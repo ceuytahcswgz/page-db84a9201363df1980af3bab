@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "9937fc94ed78f9e650030f47",
+  "owner": "ceuytahcswgz",
+  "repo": "page-db84a9201363df1980af3bab",
+  "title": "RexCloud",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "db84a9201363df1980af3bab",
+      "a": "RexCloud",
+      "b": "2027官方最新地址导航",
+      "entity": "RexCloud",
+      "brand": "RexCloud",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "d85be1f39975824b596d108f64fb5229300b045f5df70dea2a2dd14727f7ba41",
+      "content": {
+        "primary_entity": "RexCloud",
+        "keyword1": "RexCloud",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_DESCRIPTION": "，RexCloud 面向跨区办公、流媒体访问与游戏加速场景，提供从基础到团队的多档订阅。基础版月付 15 元含 100GB 流量，旗舰版月付 35 元升级至 300GB 与 5 台设备，团队版月付 85 元覆盖 20 台设备与千兆流量池。",
+          "AI_HERO_SUBTITLE": "多设备订阅，按需选档",
+          "AI_HERO_INTRO": "RexCloud 提供基础版、旗舰版与团队版三档海外加速订阅，分别对应轻量浏览、多设备高频使用与团队协作场景，可根据流量、设备数和线路需求灵活选择月付或年付方案。",
+          "AI_VISUAL_TITLE": "RexCloud 订阅速览",
+          "AI_HIGHLIGHT_1": "基础版 ¥15/月，100GB 流量",
+          "AI_HIGHLIGHT_2": "旗舰版 ¥35/月，5 台设备",
+          "AI_HIGHLIGHT_3": "团队版 ¥85/月，20 台设备",
+          "AI_FEATURES_TITLE": "套餐与使用要点",
+          "AI_FEATURES_INTRO": "根据流量强度、在线设备数量与线路等级匹配对应订阅。",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 适合日常浏览，旗舰版 300GB 适合流媒体，团队版 1000GB 适合多终端并发。",
+          "AI_FEATURE_TITLE_2": "按设备数量匹配",
+          "AI_FEATURE_TEXT_2": "3 台、5 台、20 台三档设备上限，对应个人、家庭与团队规模，避免超出并发限制。",
+          "AI_FEATURE_TITLE_3": "按周期付费",
+          "AI_FEATURE_TEXT_3": "月付灵活试用，年付折算约十个月价格，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "依据设备系统选择对应客户端，并在客户端内导入订阅链接完成配置。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，年付分别约 ¥150、¥350、¥850，按流量与设备上限逐档提升。",
+          "AI_GUIDE_TITLE": "配置三步",
+          "AI_GUIDE_INTRO": "从选择订阅到客户端导入，按步骤完成 RexCloud 配置。",
+          "AI_STEP_TITLE_1": "选择订阅",
+          "AI_STEP_TEXT_1": "根据常用设备数量与月流量需求，在基础版、旗舰版、团队版中选定一档并完成购买。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统版本与客户端类型，核对同时在线设备数量不超过所选套餐上限。",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_STEP_TEXT_3": "在对应客户端中按文档粘贴订阅链接，刷新节点列表后即可选择线路使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备数量与付费周期。",
+          "AI_CLOSING_TITLE": "选对档位更省心",
+          "AI_CLOSING_TEXT": "先确认设备数与月流量，再挑选 RexCloud 基础版、旗舰版或团队版完成订阅。",
+          "AI_FAQ_ANSWER_1": "基础版每月 15 元，含 100GB 流量与 3 台设备；旗舰版每月 35 元，含 300GB 流量、5 台设备与 IPLC 专线优化；团队版每月 85 元，含 1000GB 流量与 20 台设备。按年付分别约 150 元、350 元与 850 元。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备同时在线，旗舰版 5 台，团队版 20 台。如果经常在手机、电脑和平板之间切换，建议选择旗舰版或团队版，避免超出设备数量后需要频繁登录退出。",
+          "AI_FAQ_ANSWER_3": "先根据设备数量和常用系统选择客户端，例如在 iOS 上使用 Shadowrocket，在电脑上使用 Clash 或 V2Ray。安装后复制订阅链接，按客户端文档的指引粘贴并更新节点列表即可。",
+          "AI_FAQ_ANSWER_4": "按年付比按月付节省两个月费用，基础版 150 元一年，旗舰版 350 元一年，团队版 850 元一年。流量按月重置，适合长期稳定使用；如果不确定用量，可以先按月付体验再调整。",
+          "AI_FAQ_ANSWER_5": "旗舰版比基础版多出 200GB 月流量、2 台设备、全节点原生流媒体解锁、IPLC 专线游戏加速优化以及 7x24 优先工单支持。适合对延迟和流媒体画质要求较高的用户。",
+          "AI_FAQ_QUESTION_1": "RexCloud 不同套餐的价格和流量有什么区别？",
+          "AI_FAQ_QUESTION_2": "各套餐支持多少台设备同时在线？",
+          "AI_FAQ_QUESTION_3": "如何为不同设备选择合适的客户端并导入订阅？",
+          "AI_FAQ_QUESTION_4": "按年付和按月付哪种更划算？",
+          "AI_FAQ_QUESTION_5": "旗舰版比基础版多了哪些权益？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "5342q1.cn",
+    "host": "5342q1.cn"
+  },
+  "file_hashes": {
+    "index.html": "2f951873298c1c01f072697bb1cd9335e3732e9db0b4460b8a3b7d170d4c8e4f",
+    "sitemap.xml": "fbe186720b93631e853771b5f1c3444be91d5d029db98906d819102da1cdb2ca",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "2e0f11c8cc2adf8f04e9a75bb45448a36ebaae401f728d94b2f4f962d6543a27",
+    "robots.txt": "94fdbb97c161c2590c460b1cb08a3076974a45879fc82b616748c004e71c5d2c",
+    "b2d8b8aeb36cbc6f7817755934544cb4.txt": "4c6f2e19f0c5917db7edbcedb1eeae4a53c58b48a6fd5099a659dc14c2fcfc95"
+  },
+  "revision": "1b8ff1e1339e8f3d5e6cd0e6eec333ee1c8e6d8bd023a7578670e3ea0b08afa4"
+}
